@@ -226,7 +226,7 @@ So for n ≥ 3 the fewest nonzero entries in any column is n − 1, attained at 
 
 ## How it was checked by computer
 
-Every step was checked independently of the proof. Columns came from Murnaghan–Nakayama, and W(c) came from direct polynomial expansion, both in plain Python.
+Every step was checked independently of the proof. Columns came from Murnaghan–Nakayama, and W(c) came from direct polynomial expansion, both in plain Python. The scripts are in the [verifications](verifications/) folder, with instructions for rerunning them.
 
 | Check | Range | Result |
 | --- | --- | --- |
