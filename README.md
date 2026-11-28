@@ -1,6 +1,6 @@
 # Proof of Jovovic's conjecture on zeros in Sₙ character table columns
 
-Nov 27, 2026 · @Gustavo
+Nov 27, 2026 · Gustavo
 
 ## Result
 
@@ -23,12 +23,14 @@ The idea in one sentence: "some nonzero row has first part a" is equivalent to a
 
 Sentences use function notation, such as N(s) or W(c), and the displayed formulas use the full notation. Here is the dictionary.
 
-```latex
+```math
 \begin{aligned}
-&\mu=(\mu_1,\dots,\mu_\ell)\vdash n,\qquad K\subseteq[\ell]=\{1,\dots,\ell\},\qquad |K|=\#K,\qquad \lVert K\rVert=\sum_{i\in K}\mu_i,\qquad p(K)=\prod_{i\in K}p_{\mu_i},\\
-&\chi(\lambda,\mu)=\chi^{\lambda}(\mu),\qquad p_\mu=\sum_\lambda \chi(\lambda,\mu)\,s_\lambda,\qquad \omega(s_\kappa)=s_{\kappa'},\quad \omega(e_j)=h_j,\quad \omega(p_\nu)=(-1)^{|\nu|-\ell(\nu)}p_\nu,\\
+&\mu=(\mu_1,\dots,\mu_\ell)\vdash n,\qquad K\subseteq[\ell]=\{1,\dots,\ell\},\qquad |K|=\#K,\\
+&\lVert K\rVert=\sum_{i\in K}\mu_i,\qquad p(K)=\prod_{i\in K}p_{\mu_i},\\
+&\chi(\lambda,\mu)=\chi^{\lambda}(\mu),\qquad p_\mu=\sum_\lambda \chi(\lambda,\mu)\,s_\lambda,\\
+&\omega(s_\kappa)=s_{\kappa'},\qquad \omega(e_j)=h_j,\qquad \omega(p_\nu)=(-1)^{|\nu|-\ell(\nu)}p_\nu,\\
 &N(s)=\#\{K:\lVert K\rVert=s\},\qquad G(x)=\prod_{i=1}^{\ell}\bigl(1+x^{\mu_i}\bigr)=\sum_s N(s)\,x^s,\\
-&S(t)=\sum_{\lVert K\rVert\le t}(-1)^{|K|},\qquad \sum_t S(t)\,\varepsilon^t=\frac{\prod_i\bigl(1-\varepsilon^{\mu_i}\bigr)}{1-\varepsilon},\qquad S(t)=(-1)^t\,\chi\bigl((n-t,1^t),\mu\bigr),\\
+&S(t)=\sum_{\lVert K\rVert\le t}(-1)^{|K|}=(-1)^t\,\chi\bigl((n-t,1^t),\mu\bigr),\qquad \sum_t S(t)\,\varepsilon^t=\frac{\prod_i\bigl(1-\varepsilon^{\mu_i}\bigr)}{1-\varepsilon},\\
 &I(b)=\{i:\ b\mid\mu_i\},\qquad T(b,L)=\sum_{K\subseteq I(b),\ \lVert K\rVert\le L}(-b)^{|K|}.
 \end{aligned}
 ```
@@ -45,15 +47,16 @@ Sentences use function notation, such as N(s) or W(c), and the displayed formula
 
 For 0 ≤ c ≤ n, define the symmetric function W(c). It depends only on μ and c.
 
-```latex
-W(c)\;=\;\sum_{\lVert K\rVert\le c}(-1)^{|K|}\,p(K)\,h_{c-\lVert K\rVert},
-\qquad\text{equivalently}\qquad
-\sum_{c\ge 0}W(c)\,t^c\;=\;H(t)\prod_{i=1}^{\ell}\bigl(1-p_{\mu_i}t^{\mu_i}\bigr).
+```math
+\begin{gathered}
+W(c)=\sum_{\lVert K\rVert\le c}(-1)^{|K|}\,p(K)\,h_{c-\lVert K\rVert},\\
+\text{equivalently}\qquad \sum_{c\ge 0}W(c)\,t^c=H(t)\prod_{i=1}^{\ell}\bigl(1-p_{\mu_i}t^{\mu_i}\bigr).
+\end{gathered}
 ```
 
 **Lemma 1 (reduction).** Let a = n − c and 1 ≤ k ≤ a. In k variables,
 
-```latex
+```math
 W(c;\,y_1,\dots,y_k)\;=\;(-1)^c\sum_{\kappa\vdash c,\ \kappa_1\le k}\chi\bigl((a,\kappa),\mu\bigr)\,s_{\kappa'}(y_1,\dots,y_k).
 ```
 
@@ -61,31 +64,31 @@ In k variables, the Schur polynomials of partitions with at most k rows are line
 
 *Proof.* (1) Let a ≥ κ₁, and expand the Jacobi–Trudi determinant for the Schur function of (a, κ) along its first row. The minor in position (1, i + 1) is the skew Jacobi–Trudi determinant of κ/(1ⁱ), which gives
 
-```latex
+```math
 s_{(a,\kappa)}\;=\;\sum_{i\ge 0}(-1)^i\,h_{a+i}\,s_{\kappa/(1^i)}\;=\;\sum_{i\ge 0}(-1)^i\,h_{a+i}\,e_i^{\perp}s_\kappa .
 ```
 
 (2) Pairing both sides with the power sum of μ gives
 
-```latex
+```math
 \chi\bigl((a,\kappa),\mu\bigr)=\langle F(a),\,s_\kappa\rangle,\qquad F(a)=\sum_{i\ge 0}(-1)^i\,e_i\,h_{a+i}^{\perp}\,p_\mu .
 ```
 
-(3) Each power sum is primitive, and hⱼ pairs to 1 with the power sum of every ρ ⊢ j. Writing Aᶜ for the complement of A in \[ℓ\],
+(3) Each power sum is primitive, and hⱼ pairs to 1 with the power sum of every ρ ⊢ j. Writing Aᶜ for the complement of A in [ℓ],
 
-```latex
+```math
 \Delta p_\mu=\sum_{A\subseteq[\ell]}p(A)\otimes p(A^c),\qquad h_j^{\perp}\,p_\mu=\sum_{\lVert A\rVert=j}p(A^c).
 ```
 
 (4) Put K = Aᶜ, so that i = c − ‖K‖. Then, using the action of ω from the Notation,
 
-```latex
+```math
 F(a)=\sum_{\lVert K\rVert\le c}(-1)^{c-\lVert K\rVert}\,e_{c-\lVert K\rVert}\,p(K),\qquad \omega F(a)=(-1)^c\,W(c).
 ```
 
 (5) Therefore
 
-```latex
+```math
 W(c)=(-1)^c\sum_{\kappa}\langle F(a),\,s_\kappa\rangle\,s_{\kappa'} .
 ```
 
@@ -93,7 +96,7 @@ In k ≤ a variables, the Schur polynomial of κ′ vanishes unless κ₁ ≤ k 
 
 **Lemma 2 (how to compute W(c)).** In finitely many variables, W(c; y) is the degree-c part of the power series
 
-```latex
+```math
 \frac{\prod_{i=1}^{\ell}\bigl(1-p_{\mu_i}(y)\bigr)}{\prod_j(1-y_j)} .
 ```
 
@@ -105,10 +108,11 @@ To prove W(c; y₁, …, yₐ) ≢ 0, it is enough to substitute numbers or new 
 
 **Orbits.** For b ≥ 1 and a variable r, let O(b, r) be the b values r, rζ, …, rζᵇ⁻¹, where ζ = exp(2πi/b). O(1, z) is just z. On O(b, r), the power sum of degree m is b·rᵐ when b divides m and 0 otherwise, and the product of the (1 − y) is 1 − rᵇ. So if y is made of orbits O(b₁, r₁), …, O(bₜ, rₜ) padded with zeros, then
 
-```latex
-W(c;\,y)\;=\;\bigl[\deg c\bigr]\;\frac{\prod_i\bigl(1-\sum_{j:\ b_j\mid\mu_i}b_j\,r_j^{\mu_i}\bigr)}{\prod_j\bigl(1-r_j^{\,b_j}\bigr)},
-\qquad
-\bigl[r_1^{e_1}\cdots r_t^{e_t}\bigr]\,W(c;\,y)\;=\;\sum_{K_1,\dots,K_t}\ \prod_j(-b_j)^{|K_j|}.
+```math
+\begin{gathered}
+W(c;\,y)=\bigl[\deg c\bigr]\;\frac{\prod_i\bigl(1-\sum_{j:\ b_j\mid\mu_i}b_j\,r_j^{\mu_i}\bigr)}{\prod_j\bigl(1-r_j^{\,b_j}\bigr)},\\
+\bigl[r_1^{e_1}\cdots r_t^{e_t}\bigr]\,W(c;\,y)=\sum_{K_1,\dots,K_t}\ \prod_j(-b_j)^{|K_j|}.
+\end{gathered}
 ```
 
 The last sum runs over pairwise disjoint sets Kⱼ ⊆ I(bⱼ) with ‖Kⱼ‖ ≤ eⱼ, where each bⱼ divides eⱼ. Each test below reads off one such coefficient. A test uses b₁ + … + bₜ variables, so it needs a ≥ b₁ + … + bₜ.
@@ -133,13 +137,13 @@ The last sum runs over pairwise disjoint sets Kⱼ ⊆ I(bⱼ) with ‖Kⱼ‖ �
 
 **Lemma 7 (two variables, counted from the complement).** Let a ≥ 2 and α + β = c. Then the coefficient of y₁ᵅy₂ᵝ in W(c; y₁, y₂) is
 
-```latex
+```math
 (-1)^{\ell}\Bigl(\;\sum_{U\subseteq[\ell],\ \lVert U\rVert\le a-2}(-1)^{|U|}\;\#\bigl\{K\subseteq[\ell]\setminus U:\ \alpha<\lVert K\rVert<\alpha+a-\lVert U\rVert\bigr\}\;-\;1\Bigr).
 ```
 
-*Proof.* By Lemma 2, the coefficient sums sgn(f)·\[L₁ ≤ α\]·\[L₂ ≤ β\] over all maps f from \[ℓ\] to {0, 1, 2}. Bin 0 means "unused" with sign +1, bins 1 and 2 carry sign −1, and Lⱼ is the load of bin j. Write each bracket as 1 minus \[Lⱼ too big\] and expand:
+*Proof.* By Lemma 2, the coefficient sums sgn(f)·[L₁ ≤ α]·[L₂ ≤ β] over all maps f from [ℓ] to {0, 1, 2}. Bin 0 means "unused" with sign +1, bins 1 and 2 carry sign −1, and Lⱼ is the load of bin j. Write each bracket as 1 minus [Lⱼ too big] and expand:
 
-```latex
+```math
 \sum_f\operatorname{sgn}(f)\,[L_1\le\alpha]\,[L_2\le\beta]\;=\;(-1)^{\ell}-2(-1)^{\ell}+\sum_{L_1>\alpha,\ L_2>\beta}\operatorname{sgn}(f).
 ```
 
@@ -153,7 +157,7 @@ Using N(s) = N′(s) + N′(s − 1) when m₁ = 1, Lemma 7 gives three formulas
 
 **Lemma 8 (rigid subset sums).** Suppose
 
-```latex
+```math
 \prod_{i=1}^{r}\bigl(1+x^{\rho_i}\bigr)\;=\;1+x^{d}+x^{2d}+\cdots+x^{Md}.
 ```
 
@@ -184,9 +188,9 @@ Fix μ ⊢ n and a, and put c = n − a. In every case below except the two exce
 
 - If 3 divides c, use Lemma 3 with b = 3.
 - If c ≡ 2 (mod 3) and m₂ ≥ 1, use Lemma 6 with t = 2. It gives S(2)·T(3, c − 2), and S(2) = −m₂ ≠ 0.
-- Otherwise use Lemma 7. Suppose every coefficient vanishes, so D(s) = 1 for 1 ≤ s ≤ n − 3. Direct checks show D(s) = 1 also for s ∈ {−2, −1, 0, n − 2, n − 1, n}. They use N′(0) = 1, N′(1) = 0, N′(2) = m₂, and the symmetry of N′ and N″. Also D(s) = 0 outside \[−2, n\]. Let ρ be μ with its 1 and all its 2's removed, with subset-sum polynomial Gᵨ(x). Summing D(s)·xˢ gives the identity below.
+- Otherwise use Lemma 7. Suppose every coefficient vanishes, so D(s) = 1 for 1 ≤ s ≤ n − 3. Direct checks show D(s) = 1 also for s ∈ {−2, −1, 0, n − 2, n − 1, n}. They use N′(0) = 1, N′(1) = 0, N′(2) = m₂, and the symmetry of N′ and N″. Also D(s) = 0 outside [−2, n]. Let ρ be μ with its 1 and all its 2's removed, with subset-sum polynomial Gᵨ(x). Summing D(s)·xˢ gives the identity below.
 
-```latex
+```math
 (1+x)\,(1+x^2)^{m_2-1}\,G_\rho(x)\,\bigl[(1+x^2)^2-m_2x^2\bigr]\;=\;\frac{1-x^{n+3}}{1-x}\qquad(m_2\ge 1).
 ```
 
