@@ -7,7 +7,7 @@ Nov 27, 2026 · Gustavo
 
 ## Result
 
-The conjecture is true. Below is a complete proof. It is my own work, not yet reviewed by a person, and every lemma was checked by computer for small n.
+The conjecture is true. Below is a complete proof, written with Claude (Anthropic's AI model). It has not yet been reviewed by a person, and every lemma was checked by computer for small n.
 
 Write χ(λ, μ) for the value of the irreducible character indexed by λ on the class of cycle type μ.
 
