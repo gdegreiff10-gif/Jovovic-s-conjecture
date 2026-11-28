@@ -1,7 +1,5 @@
 # Proof of Jovovic's conjecture on zeros in Sₙ character table columns
 
-Nov 27, 2026 · @Gustavo
-
 ## Result
 
 The conjecture is true. Below is a complete proof. It is my own work, not yet reviewed by a person, and every lemma was checked by computer for small n.
