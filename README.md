@@ -148,7 +148,7 @@ The last sum runs over pairwise disjoint sets Kⱼ ⊆ I(bⱼ) with ‖Kⱼ‖ �
 *Proof.* By Lemma 2, the coefficient sums sgn(f)·[L₁ ≤ α]·[L₂ ≤ β] over all maps f from [ℓ] to {0, 1, 2}. Bin 0 means "unused" with sign +1, bins 1 and 2 carry sign −1, and Lⱼ is the load of bin j. Write each bracket as 1 minus [Lⱼ too big] and expand:
 
 ```math
-\sum_f\operatorname{sgn}(f)\,[L_1\le\alpha]\,[L_2\le\beta]\;=\;(-1)^{\ell}-2(-1)^{\ell}+\sum_{L_1>\alpha,\ L_2>\beta}\operatorname{sgn}(f).
+\sum_f\mathrm{sgn}(f)\,[L_1\le\alpha]\,[L_2\le\beta]\;=\;(-1)^{\ell}-2(-1)^{\ell}+\sum_{L_1>\alpha,\ L_2>\beta}\mathrm{sgn}(f).
 ```
 
 The first term has no constraint, and each part contributes 1 − 1 − 1. In a term with only bin j constrained, every part outside bin j cancels (unused versus the free bin), so only "all parts in bin j" survives. In the last sum the unused set U has ‖U‖ ≤ n − c − 2 = a − 2. The other parts split into K (bin 1) and the rest (bin 2), with ‖K‖ in the stated window. ∎
